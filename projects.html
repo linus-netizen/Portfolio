@@ -6,70 +6,154 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Linus Iddi</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="js/main.js" defer></script>
+
+<style type="text/tailwindcss">
+    @custom-variant dark (&:where(.dark, .dark *));
+</style>
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-gray-50 text-gray-800
+             dark:bg-gray-950 dark:text-gray-100
+             transition-colors duration-300">
 
     <!-- HEADER -->
-    <header class="sticky top-0 z-50 bg-gray-800/95
-                   backdrop-blur-md text-white shadow-lg">
+   
+<header class="sticky top-0 z-50 bg-gray-800/95
+               backdrop-blur-md text-white shadow-lg">
 
-        <div class="max-w-7xl mx-auto px-5 py-4
-                    flex flex-col md:flex-row
-                    justify-between items-center gap-5">
+    <div class="max-w-7xl mx-auto px-5 py-4
+                flex justify-between items-center gap-5">
 
-            <!-- LOGO -->
-            <div class="text-center md:text-left">
-                <h1 class="text-3xl lg:text-4xl
-                           font-extrabold tracking-tight">
-                    Linus <span class="text-orange-500">Iddi.</span>
-                </h1>
-                <p class="text-xs text-gray-300 tracking-widest uppercase">
-                    Web Developer
-                </p>
-            </div>
+        <!-- Logo -->
 
-            <!-- NAVIGATION -->
-            <nav>
-                <ul class="flex flex-wrap justify-center
-                           items-center gap-6 md:gap-10
-                           text-sm font-medium">
+        <div>
+            <h1 class="text-2xl md:text-3xl lg:text-4xl
+                       font-extrabold tracking-tight">
+                Linus <span class="text-orange-500">Iddi.</span>
+            </h1>
 
-                    <li>
-                        <a href="index.html"
-                           class="hover:text-orange-400 transition">
-                            Home
-                        </a>
-                    </li>
+            <p class="text-xs text-gray-300 tracking-widest uppercase">
+                Web Developer
+            </p>
+        </div>
 
-                    <li>
-                        <a href="about.html"
-                           class="hover:text-orange-400 transition">
-                            About
-                        </a>
-                    </li>
+        <!-- Desktop Navigation -->
 
-                    <li>
-                        <a href="projects.html"
-                           aria-current="page"
-                           class="text-orange-400">
-                            Projects
-                        </a>
-                    </li>
+        <nav class="hidden md:block">
 
-                </ul>
-            </nav>
+            <ul class="flex items-center gap-6 lg:gap-10
+                       text-sm font-medium">
 
-            <!-- CTA -->
+                <li>
+                    <a href="index.html"
+                       class="hover:text-orange-400 transition">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html"
+                       class="hover:text-orange-400 transition">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="projects.html"
+                       class="hover:text-orange-400 transition">
+                        Projects
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+        <!-- Header Buttons -->
+
+        <div class="flex items-center gap-3">
+
+            <!-- Theme Toggle -->
+
+            <button id="theme-btn"
+                    type="button"
+                    aria-label="Switch to dark mode"
+                    aria-pressed="false"
+                    class="bg-gray-700 hover:bg-gray-600
+                           rounded-lg p-2 text-xl">
+                🌙
+            </button>
+
+            <!-- Consultation Button -->
+
             <a href="index.html#contact"
-               class="bg-orange-500 hover:bg-orange-600
-                      px-6 py-3 rounded-lg font-semibold
-                      text-sm transition duration-300">
+               class="hidden lg:block bg-orange-500
+                      hover:bg-orange-600 px-6 py-3
+                      rounded-lg text-sm font-semibold">
                 Get Free Consultation
             </a>
 
+            <!-- Mobile Menu Button -->
+
+            <button id="menu-btn"
+                    type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="mobile-menu"
+                    class="md:hidden text-3xl
+                           hover:text-orange-400
+                           focus-visible:outline-2">
+                ☰
+            </button>
+
         </div>
-    </header>
+
+    </div>
+
+    <!-- Mobile Navigation -->
+
+    <nav id="mobile-menu"
+         class="hidden md:hidden bg-gray-900
+                px-5 py-6 border-t border-gray-700">
+
+        <ul class="flex flex-col gap-5 text-center">
+
+            <li>
+                <a href="index.html"
+                   class="hover:text-orange-400">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="about.html"
+                   class="hover:text-orange-400">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="projects.html"
+                   class="hover:text-orange-400">
+                    Projects
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html#contact"
+                   class="inline-block bg-orange-500
+                          px-6 py-3 rounded-lg">
+                    Get Free Consultation
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
 
 
     <main>
@@ -479,5 +563,16 @@
         </div>
     </footer>
 
+    <!-- Back to Top Button -->
+
+<button id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        class="hidden fixed bottom-6 right-6 z-50
+               bg-orange-500 hover:bg-orange-600
+               text-white rounded-full w-12 h-12
+               shadow-lg text-2xl transition-colors">
+    ↑
+</button>
 </body>
 </html>
