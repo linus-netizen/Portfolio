@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <header class="sticky top-0 z-20 z-20 bg-gray-600 flex flex-col sm:flex-col md:flex-row lg:flex-row gap-3  justify-between items-center hover:bg-gray-900/80 transition-all duration-300  p-2 hover:backdrop-blur-md  text-slate-200">
+
+
+        <div class=" flex flex-col sm:flex-col md:flex-row lg:flex-row px-4 py-3 sm:px-3 py-2  ">
+            <h1 class=" text-6xl sm:text-2xl md:text-3xl lg:text-5xl font-extrabold tracking-tight">Linus Iddi</h1>
+            <p class="text-sm text-center">Web Developer</p>
+        </div>
+
+        <nav class="flex flex-col items-center sm:flex-col md:flex-row lg:flex-row  justify-between gap-1 sm:gap-1 md:gap-10 lg:gap-10">
+            <ul class="flex flex-wrap justify-center gap-6"><li><a href="index.html" class="hover:text-slate-500">Home</a></li></ul>
+            <ul><li><a href="about.html" class="hover:text-slate-500">About</a></li></ul>
+            <ul><li><a href="projects.html" class="hover:text-slate-500">Projects</a></li></ul>
+        </nav>
+
+
+        <button type="button" class="bg-orange-500 hover:bg-orange-600 px-4 py-2 rounded-full sm:rounded-full md:rounded-md lg:rounded-lg" ><a href="#contact">Get Free Consultation</a></button>
+    </header>
+
+
+    <main >
+
+        <section class="bg-[url(images/background.jpg)] pt-5 bg-cover bg-no-repeat relative pb-20  h-95 sm:h-109 md:h-135 lg:h-175 ">
+            <div class="bg-gradient-to-b from-bg-gray-100 to-white/50 inset-0"></div>
+    <div class="flex flex-col sm:flex-col md:flex-col lg:flex-col ">
+        <div class="mt-2 p-8 sm:p-8 md:p-20 lg:p-20 max-w-full sm:max-w-full md:max-1/2 lg:max-w-2/3 text-slate-500">
+            <p class="text-orange-400 text-sm sm:text-sm md:text-xl lg:text-xl md:text-center ">Get Every Single Solution.</p>
+            <h1 class="tracking-tight text-4xl sm:4xl md:text-5xl lg:text-7xl font-bold mb-4 text-white ">I'm Web Developer <br> Linus A. Iddi</h1>
+            <p class="ext-gray-300 leading-relaxed text-sm md:text-lg lg:text-lg text-left">I build responsive, accessible websites using HTML and Tailwind CSS, and I’m moving into React and Java to create full-stack web applications. Every project I take on is a chance to write cleaner code and solve real problems. Take a look at my work below and see what we can build together.</p>
+        </div>
+
+
+        <div class="flex justify-center sm:justify-center lg:items-left gap-5">
+            <button class="bg-orange-400 px-4 sm:px-8 md:px-20 lg:px-30 py-2 rounded-full sm:rounded-full md:rounded-md lg:rounded-lg"><a href="about.html">Learn More</a></button>
+            <button class="bg-orange-400 px-8 sm:px-8 md:px-20 lg:px-30 py-2 rounded-full sm:rounded-full md:rounded-md lg:rounded-lg"><a href="#contact">Hire Me</a></button>
+        </div>
+    
+    </div>
+
+        </section>
+
+        <section id="contact" class="p-4 mb-8 ">
+            <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl  text-center mt-4 font-semibold mb-1">Contact Me</h2>
+            <p class="text-sm sm:text-lg  text-center mb-7 lg:mb-8">Let's work together. Message me </p>
+            <form class="bg-gray-200 rounded-lg p-4 flex flex-col w-full sm:max-w-lg md:max-w-xl lg:max-w-1/2 sm:rounded-xl mx-auto border-t-6 border-black">
+                <label for="name" class="text-xl font-bold">Name</label>
+                <input id="name" name="name" type="text" required class="w-full border rounded-lg p-1 mb-2">
+
+
+                <label for="email" class="text-xl font-bold">Email</label>
+                <input type="email" id="email" name="email" required placeholder="name@email.com" class="w-full border rounded-lg p-1 mb-2">
+
+
+                <label for="subject" class="text-xl font-bold">Subject</label>
+                <select id="subject" name="subject" class="border rounded-lg py-2">
+                    <option value="" disabled selected >Select Topic</option>
+                    <option value="general">General Questions</option>
+                    <option value="enquiry">Project Enquiry</option>
+                    <option value="consult">Consultation</option>
+                </select>
+
+
+                <label for="message" class="text-xl font-bold">Message</label>
+                <textarea id="message" name="message" placeholder="type your message" class="border rounded-lg h-40 mb-8 p-2"></textarea>
+
+
+                <button type="submit" class="bg-orange-400 rounded-full text-center py-2 ">Send</button>
+
+
+            </form>
+        </section>
+
+
+       <footer class="bg-gray-950 text-gray-400 py-8 px-5">
+
+        <div class="max-w-7xl mx-auto flex flex-col
+                    md:flex-row justify-between items-center
+                    gap-4 text-center md:text-left">
+
+            <p class="text-sm">
+                &copy; 2026 Linus Iddi. All rights reserved.
+            </p>
+
+            <p class="text-sm">
+                Designed & Built with
+                <span class="text-orange-500 font-semibold">
+                    HTML & Tailwind CSS
+                </span>
+            </p>
+
+        </div>
+    </footer>
+
+
+
+    </main>
+</body>
+</html>
+
